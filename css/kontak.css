@@ -1,0 +1,163 @@
+/* ========== GLOBAL STYLE ========== */
+body {
+    font-family: "Poppins", sans-serif;
+    background: url("../image/suasana2.png") center/cover no-repeat fixed;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 0.3px;
+  }
+  
+  /* ========== HEADER ========== */
+  header {
+    background: linear-gradient(145deg, #6b4f3a, #4a3527);
+    color: #fff;
+    text-align: center;
+    padding: 55px 20px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25);
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 600;
+  }
+  
+  header p {
+    margin-top: 8px;
+    font-size: 15px;
+    opacity: 0.9;
+  }
+  
+  /* ========== NAVBAR ========== */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.60);
+    padding: 14px 22px;
+    backdrop-filter: blur(4px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid rgba(255, 235, 205, 0.15);
+  }
+  
+  .nav-logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #f5d7b2;
+    letter-spacing: 1px;
+  }
+  
+  .nav-links a {
+    color: #f8e5ca;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #ffcc91;
+  }
+  
+  .nav-links .active {
+    color: #ffc78a;
+    border-bottom: 2px solid #ffc78a;
+    padding-bottom: 2px;
+  }
+  
+  /* ========== MAIN ========== */
+  main {
+    padding: 45px 20px;
+  }
+  
+  /* SECTION TITLE */
+  #kontak h2 {
+    font-size: 30px;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 35px;
+    font-weight: 600;
+  }
+  
+  /* ========== CONTACT WRAPPER ========== */
+  .kontak-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  /* ========== CONTACT CARD ========== */
+  .kontak-box {
+    background: #ffffff;
+    padding: 25px;
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.08);
+    border: 1px solid #e8d9c7;
+    transition: 0.3s ease;
+  }
+  
+  .kontak-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 12px 25px rgba(0,0,0,0.12);
+    background: #fff9f3;
+  }
+  
+  .kontak-box h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #4a3527;
+    background: #f3e6d6;
+    padding: 8px 12px;
+    display: inline-block;
+    border-radius: 10px;
+    margin-bottom: 14px;
+  }
+  
+  /* ========== MAP CARD ========== */
+  .kontak-map {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.08);
+    border: 1px solid #e8d9c7;
+    transition: 0.3s;
+  }
+  
+  .kontak-map:hover {
+    transform: translateY(-6px);
+    background: #fff9f3;
+    box-shadow: 0px 12px 25px rgba(0,0,0,0.12);
+  }
+  
+  /* LINK STYLE */
+  a {
+    color: #7b5a44;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+  }
+  
+  a:hover {
+    color: #b07b51;
+  }
+  
+  /* ========== FOOTER ========== */
+  footer {
+    text-align: center;
+    background: #4b3f34;
+    color: #f5dec2;
+    padding: 18px;
+    margin-top: 55px;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    font-size: 14px;
+    box-shadow: 0px -3px 12px rgba(0,0,0,0.2);
+  }
+  

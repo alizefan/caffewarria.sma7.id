@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun Caffe Waria</title>
+
+  <link rel="stylesheet" href="css/sign.up.css">
+</head>
+
+<body class="signup-page">
+
+  <div class="signup-container">
+    <div class="signup-box fade-in">
+      
+      <div class="avatar">
+        <img src="image/caffe waria.png" alt="Logo">
+      </div>
+
+      <h2>Buat Akun Baru</h2>
+
+      <form action="index.html" method="get">
+        <input type="text" placeholder="Nama Lengkap" required>
+        <input type="email" placeholder="Email" required>
+        <input type="text" placeholder="Alamat Lengkap" required>
+        <input type="text" placeholder="Nomor Telepon" required>
+
+        <div class="password-box">
+          <input type="password" id="password" placeholder="Password" required>
+          <span class="toggle-password-sign" onclick="togglePw()">▣</span>
+        </div>
+
+        <button type="submit">Daftar</button>
+      </form>
+
+      <p style="margin-top: 15px; color:#d8b684;">
+        Sudah punya akun? <a href="index.html" style="color:#ffcf8b; text-decoration:none;">Login</a>
+      </p>
+
+    </div>
+  </div>
+
+  <script>
+    function togglePw() {
+      const pw = document.getElementById("password");
+      const icon = document.querySelector(".toggle-password-sign");
+      if (pw.type === "password") {
+        pw.type = "text";
+        icon.textContent = "▣";
+      } else {
+        pw.type = "password";
+        icon.textContent = "▢";
+      }
+    }
+  </script>
+
+</body>
+</html>

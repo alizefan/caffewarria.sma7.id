@@ -1,0 +1,79 @@
+body.signup-page {
+    font-family: "Poppins", sans-serif;
+    background: url("../image/suasana2.png") no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .signup-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .signup-box {
+    background: rgba(0,0,0,0.45);
+    border: 1px solid rgba(255,255,255,0.15);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+    border-radius: 20px;
+    padding: 40px 50px;
+    width: 360px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .signup-box .avatar img {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+    border: 2px solid #c49a6c;
+  }
+  
+  .signup-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.18);
+    color: white;
+  }
+  
+  .signup-box input:focus {
+    background: rgba(255,255,255,0.28);
+    box-shadow: 0 0 10px rgba(196,154,108,0.7);
+  }
+  
+  .password-box {
+    position: relative;
+  }
+  
+  .toggle-password-sign {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #f3d3a8;
+    cursor: pointer;
+  }
+  
+  .signup-box button {
+    width: 100%;
+    padding: 13px;
+    background: #c49a6c;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .signup-box button:hover {
+    background: #d8b684;
+    transform: scale(1.05);
+  }
+  

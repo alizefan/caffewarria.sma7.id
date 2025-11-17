@@ -1,0 +1,295 @@
+<!-- Updated Kel 14 HTML & CSS combined in one file -->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kel 14 - Caffe Waria</title>
+  <style>
+    /* GLOBAL */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: url('../image/suasana2.png') center/cover no-repeat fixed;
+      color: #fff;
+      backdrop-filter: blur(3px);
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: rgba(0,0,0,0.45);
+      border-bottom: 2px solid rgba(255,255,255,0.2);
+    }
+
+    header h1 {
+      font-size: 42px;
+      text-shadow: 0 0 10px #000;
+    }
+
+    /* NAVIGATION */
+    .navbar {
+      width: 100%;
+      padding: 15px 30px;
+      background: rgba(0,0,0,0.60);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 99;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .nav-logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #ffdd9e;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      margin-left: 30px;
+      font-size: 17px;
+      transition: .2s;
+    }
+
+    /* MENU SECTION */
+    .menu-section {
+      padding: 40px 20px;
+    }
+
+    .menu-section h2 {
+      font-size: 30px;
+      text-align: center;
+      margin-bottom: 25px;
+      color: #ffeac2;
+      text-shadow: 0 0 10px #000;
+    }
+
+    /* MENU CARD GRID */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      padding: 0 10px;
+    }
+
+    .menu-card {
+      background: rgba(0,0,0,0.55);
+      border-radius: 15px;
+      padding: 18px;
+      text-align: center;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 0 15px rgba(0,0,0,0.5);
+      transition: 0.25s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-card img {
+      width: 85%;        /* FIX: gambar tidak terlalu besar */
+      max-height: 150px; /* FIX: biar proporsional */
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .menu-card h3 {
+      color: #ffd79a;
+      margin-bottom: 6px;
+    }
+
+    .harga {
+      color: #ffcc7a;
+      font-size: 17px;
+      margin: 8px 0 12px;
+      font-weight: bold;
+    }
+
+    /* INPUT JUMLAH */
+    .menu-card input[type='number'] {
+      width: 65px;
+      padding: 5px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.9);
+      font-size: 15px;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: rgba(0,0,0,0.6);
+      margin-top: 40px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .checkout-box {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.checkout-btn {
+  background: linear-gradient(135deg, #ff7a7a, #ff3d3d);
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0px 6px 15px rgba(255, 70, 70, 0.3);
+  transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(255, 50, 50, 0.4);
+  background: linear-gradient(135deg, #ff4b4b, #ff1f1f);
+}
+
+.checkout-btn:active {
+  transform: scale(0.97);
+}
+
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Caffe Waria</h1>
+    <p>Makan enak, harga bersahabat.</p>
+  </header>
+
+  <nav class="navbar">
+    <div class="nav-logo">Caffe Waria</div>
+    <div class="nav-links">
+      <a href="#makanan">Makanan</a>
+      <a href="#minuman">Minuman</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="sapaan"></section>
+  
+    <!-- MAKANAN -->
+    <section id="makanan" class="menu-section">
+      <h2>Makanan</h2>
+      <div class="menu-grid">
+  
+        <div class="menu-card">
+          <img src="../image/kentang.png" alt="Kentang">
+          <h3>French Fries</h3>
+          <p class="harga">Rp 90.000</p>
+          <input type="number" min="1" max="15" placeholder="0">
+        </div>
+  
+        <div class="menu-card">
+          <img src="../image/karage.png" alt="Karage">
+          <h3>Chicken Karage</h3>
+          <p class="harga">Rp 75.000</p>
+          <input type="number" min="1" max="15" placeholder="0">
+        </div>
+  
+        <div class="menu-card">
+          <img src="../image/katsu.png" alt="Katsu">
+          <h3>Chicken Katsu</h3>
+          <p class="harga">Rp 150.000</p>
+          <input type="number" min="1" max="15" placeholder="0">
+        </div>
+        
+      </div>
+    </section>
+  
+    <!-- MINUMAN -->
+    <section id="minuman" class="menu-section">
+      <h2>Minuman</h2>
+      <div class="menu-grid">
+  
+        <div class="menu-card">
+          <img src="../image/latte.png" alt="Latte">
+          <h3>Latte</h3>
+          <p class="harga">Rp 35.000</p>
+          <input type="number" min="1" max="15" placeholder="0">
+        </div>
+  
+        <div class="menu-card">
+          <img src="../image/CINOO.png" alt="Cappuccino">
+          <h3>Cappuccino</h3>
+          <p class="harga">Rp 40.000</p>
+          <input type="number" min="1" max="15" placeholder="0">
+        </div>
+  
+        <div class="menu-card">
+          <img src="../image/milkkcok.png" alt="Milkshake">
+          <h3>Milkshake</h3>
+          <p class="harga">Rp 30.000</p>
+          <input type="number" min="1" max="15" placeholder="0">
+        </div>
+  
+      </div>
+    </section>
+  
+    <!-- TOMBOL LANJUT PEMBAYARAN -->
+    <div class="checkout-box">
+      <button class="checkout-btn" onclick="lanjutPembayaran()">
+        Lanjutkan Pembayaran
+      </button>
+    </div>
+  
+  </main>
+  
+
+<footer>
+  <p>© 2025 Caffe Waria</p>
+</footer>
+
+<!-- ================================ -->
+<!--   SCRIPT TARO DI SINI YA BRO 😎   -->
+<!-- ================================ -->
+<script>
+function lanjutPembayaran() {
+  const cards = document.querySelectorAll(".menu-card");
+  let pesanan = [];
+
+  cards.forEach(card => {
+    const nama = card.querySelector("h3").innerText;
+    const harga = card.querySelector(".harga").innerText.replace("Rp ", "").replace(".", "");
+    const jumlah = card.querySelector("input").value;
+
+    if (jumlah > 0) {
+      pesanan.push({
+        nama: nama,
+        harga: parseInt(harga),
+        jumlah: parseInt(jumlah),
+        subtotal: parseInt(harga) * parseInt(jumlah)
+      });
+    }
+  });
+
+  if (pesanan.length === 0) {
+    alert("Anda belum memilih apapun.");
+    return;
+  }
+
+  localStorage.setItem("pesananUser", JSON.stringify(pesanan));
+  window.location.href = "payment.html";
+}
+</script>
+
+</body>
+</html>
